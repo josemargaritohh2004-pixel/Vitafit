@@ -1,0 +1,317 @@
+
+/* --------- Estilos base --------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #fff;
+}
+
+/* --------- Encabezado --------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #0f0f0f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.logo span {
+    color: #f9d342;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #f9d342;
+}
+
+.btn-login {
+    background-color: #f9d342;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #fff;
+}
+
+/* SECCIÓN HERO */
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 90vh;
+    padding: 0 5%;
+    color: white;
+    overflow: hidden;
+}
+
+/* Imagen de fondo */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("imagenes/gym.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -2;
+}
+
+/* Degradado de izquierda a derecha (para difuminar) */
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.8) 30%, rgba(0, 0, 0, 0.4) 60%, rgba(0, 0, 0, 0) 100%);
+    z-index: -1;
+}
+
+.hero-texto {
+    max-width: 600px;
+    z-index: 1;
+}
+
+.hero-texto h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-texto p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn-principal {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #f5b400;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.btn-principal:hover {
+    background-color: #ffd95e;
+}
+
+/* --------- Sección servicios --------- */
+.servicios {
+    text-align: center;
+    padding: 80px 60px;
+    background-color: #111;
+}
+
+.servicios h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #fff;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* Tarjeta base */
+.tarjeta {
+    background-color: #1a1a1a;  /* Negro por defecto */
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    color: #fff;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.05);
+}
+
+/* Efecto al pasar el cursor: cambia a amarillo */
+.tarjeta:hover {
+    background-color: #f9d342;   /* Amarillo */
+    color: #000;                 /* Texto negro */
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+}
+
+/* Ícono */
+.icono {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Título */
+.tarjeta h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    transition: color 0.3s;
+}
+
+/* Texto */
+.tarjeta p {
+    font-size: 15px;
+    color: #ccc;
+    transition: color 0.3s;
+}
+
+/* Hover texto negro */
+.tarjeta:hover h3,
+.tarjeta:hover p {
+    color: #000;
+}
+
+/* Botón */
+.btn-secundario {
+    display: inline-block;
+    margin-top: 15px;
+    color: #f9d342;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Botón cambia en hover */
+.tarjeta:hover .btn-secundario {
+    color: #000;
+}
+
+/* ---------- Tarjeta especial (Nutrición) ----------- */
+.tarjeta.especial {
+    background-color: #1a1a1a; /* Igual que las demás */
+    color: #fff;
+    transition: all 0.4s ease;
+}
+
+.tarjeta.especial:hover {
+    background-color: #f9d342;  /* Amarillo al pasar el cursor */
+    color: #000;
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+}
+
+.tarjeta.especial h3,
+.tarjeta.especial p {
+    color: #ccc;
+    transition: color 0.3s;
+}
+
+.tarjeta.especial:hover h3,
+.tarjeta.especial:hover p {
+    color: #000;
+}
+
+.tarjeta.especial .btn-secundario {
+    color: #f9d342;
+}
+
+.tarjeta.especial:hover .btn-secundario {
+    color: #000;
+}
+
+/* CONTENEDOR DE BOTONES EN EL HEADER */
+.botones-header {
+    display: flex;
+    gap: 10px;
+}
+
+/* BOTÓN INICIAR SESIÓN */
+.btn-login {
+    background-color: transparent;
+    border: 2px solid #f5b400;
+    color: #f5b400;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #f5b400;
+    color: black;
+}
+
+/* BOTÓN REGISTRAR CUENTA */
+.btn-registro {
+    background-color: transparent;
+    border: 2px solid #f5b400;
+    color: #f5b400;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-registro:hover {
+    background-color: #f5b400;
+    color: black;
+}
+
+
+
+/* --------- Footer --------- */
+footer {
+    background-color: #0f0f0f;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+    color: #888;
+}
+
+/* BOTÓN CERRAR SESIÓN */
+.btn-cerrar {
+    background-color: transparent;
+    border: 2px solid #f5b400;
+    color: #f5b400;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-left: 10px;
+}
+
+.btn-cerrar:hover {
+    background-color: #f5b400;
+    color: black;
+}

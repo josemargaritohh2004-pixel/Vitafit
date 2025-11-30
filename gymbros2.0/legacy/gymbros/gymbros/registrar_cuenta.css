@@ -1,0 +1,87 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0d0d0d;
+    color: white;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.registro-contenedor {
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.3);
+    text-align: center;
+}
+
+.registro-contenedor h1 {
+    color: #f5b400;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+.form-registro .campo {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-registro label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-registro input,
+.form-registro select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #333;
+    border-radius: 5px;
+    background-color: #262626;
+    color: white;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-registro input:focus,
+.form-registro select:focus {
+    border-color: #f5b400;
+    outline: none;
+}
+
+.btn-principal {
+    width: 100%;
+    padding: 12px;
+    background-color: #f5b400;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn-principal:hover {
+    background-color: #ffd95e;
+}
+
+/* Botón de volver */
+.btn-volver {
+    display: inline-block;
+    margin-top: 15px;
+    color: #f5b400;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.btn-volver:hover {
+    color: #ffd95e;
+}
